@@ -1,0 +1,36 @@
+.years-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.year-input {
+  width: 96px;
+  flex-shrink: 0;
+}
+.years-hint {
+  margin-left: auto;
+}
+
+.obj-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.obj-check {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: var(--rounded-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+.obj-check.is-done {
+  background: var(--color-surface-raised);
+  border: 1.5px solid var(--color-success);
+  color: var(--color-success);
+}

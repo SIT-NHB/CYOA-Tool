@@ -1,0 +1,225 @@
+/* ============ Shared screen patterns ============ */
+
+/* Two-column wizard layout */
+.cols {
+  display: flex;
+  gap: var(--space-6);
+  align-items: flex-start;
+  width: 100%;
+}
+.col-main {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.col-side {
+  width: 340px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* Panel (section card) */
+.panel {
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.panel-sunken {
+  background: var(--color-surface-sunken);
+  border-color: var(--color-border-strong);
+}
+.panel-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.panel-title {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 15px;
+}
+.panel-meta {
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--color-on-surface-subtle);
+}
+
+/* Form fields */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field-label {
+  font-size: 13px;
+  color: var(--color-on-surface-muted);
+}
+.input,
+.textarea {
+  width: 100%;
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--rounded-md);
+  padding: 11px 14px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--color-on-surface);
+}
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--color-on-surface-subtle);
+}
+.input:focus,
+.textarea:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -1px;
+}
+.textarea {
+  resize: vertical;
+  min-height: 72px;
+  line-height: 1.6;
+}
+.field-row {
+  display: flex;
+  gap: var(--space-4);
+}
+.field-row > .field {
+  flex: 1;
+}
+
+/* Character tabs (pill) */
+.char-tabs {
+  display: flex;
+  gap: 4px;
+}
+.char-tab {
+  border: none;
+  background: transparent;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: var(--rounded-full);
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--color-on-surface-muted);
+}
+.char-tab.is-active {
+  background: var(--color-success-subtle);
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+/* Scene chips */
+.scene-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.scene-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 14px 0 6px;
+  border-radius: var(--rounded-full);
+  background: var(--color-surface-sunken);
+  font-size: 13px;
+  color: var(--color-on-surface);
+}
+.scene-num {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--rounded-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-body);
+  flex-shrink: 0;
+}
+/* reached / done variant (live) */
+.scene-chip.is-done {
+  background: var(--color-primary-subtle);
+}
+.scene-chip.is-done .scene-num {
+  background: var(--color-overlay);
+}
+.scene-chip.is-muted {
+  background: var(--color-surface-sunken);
+  color: var(--color-on-surface-subtle);
+  opacity: 0.7;
+}
+.scene-chip.is-muted .scene-num {
+  background: var(--color-on-surface-subtle);
+}
+
+/* Duration stepper */
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 8px;
+  border-radius: var(--rounded-full);
+  background: var(--color-surface-sunken);
+}
+.stepper-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: var(--rounded-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stepper-btn:hover {
+  background: var(--color-primary-hover);
+}
+.stepper-value {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 17px;
+}
+
+/* Dashed "add" chip / row */
+.add-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 14px;
+  border-radius: var(--rounded-full);
+  border: 1px dashed var(--color-border-strong);
+  background: transparent;
+  color: var(--color-on-surface-muted);
+  font-size: 13px;
+}
+.add-chip:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* Plain data chip (key events, characters) */
+.data-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 14px;
+  border-radius: var(--rounded-full);
+  background: var(--color-surface-sunken);
+  color: var(--color-on-surface);
+  font-size: 13px;
+}

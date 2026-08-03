@@ -1,0 +1,120 @@
+.quiz-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.quiz-pill {
+  border: none;
+  height: 34px;
+  padding: 0 16px;
+  border-radius: var(--rounded-full);
+  background: var(--color-surface-sunken);
+  color: var(--color-on-surface-muted);
+  font-family: var(--font-body);
+  font-size: 13px;
+}
+.quiz-pill.is-active {
+  background: var(--color-overlay);
+  color: var(--color-on-primary);
+  font-weight: 500;
+}
+
+.results-cols {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+.results-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.qr-type {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  height: 26px;
+  padding: 0 12px;
+  border-radius: var(--rounded-full);
+  background: var(--color-info-subtle);
+  color: var(--color-info);
+  font-size: 13px;
+}
+
+.dist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
+}
+.dist-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 5px;
+}
+.dist-label {
+  font-size: 14px;
+}
+.dist-label.is-correct {
+  color: var(--color-success);
+  font-weight: 500;
+}
+.dist-bar {
+  height: 8px;
+  border-radius: var(--rounded-full);
+  background: var(--color-surface-sunken);
+  overflow: hidden;
+}
+.dist-fill {
+  height: 100%;
+  border-radius: var(--rounded-full);
+  background: var(--color-bark);
+  opacity: 0.55;
+}
+.dist-fill.is-correct {
+  background: var(--color-success);
+  opacity: 1;
+}
+
+.popular {
+  background: var(--color-success-subtle);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Results table */
+.results-table {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+}
+.rt-head,
+.rt-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 120px;
+  align-items: center;
+  padding: 12px 24px;
+  gap: 12px;
+}
+.rt-head {
+  color: var(--color-on-surface-muted);
+  font-size: 13px;
+  border-bottom: 1px solid var(--color-border);
+}
+.rt-row {
+  font-size: 14px;
+}
+.rt-row.is-alt {
+  background: var(--color-surface-sunken);
+}
+.rt-right {
+  text-align: right;
+  justify-self: end;
+}

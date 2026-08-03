@@ -1,0 +1,56 @@
+:root {
+  /* ---- Colors ---- */
+  --color-canvas: #f3ebd9;
+  --color-surface: #fbf6e9;
+  --color-surface-raised: #fffdf6;
+  --color-surface-sunken: #ede3cd;
+  --color-on-surface: #2e3a26;
+  --color-on-surface-muted: #786d55;
+  --color-on-surface-subtle: #a79b80;
+
+  --color-bark: #8e6034;
+  --color-bark-subtle: #efe0ce;
+  --color-on-bark: #fbf6e9;
+
+  --color-primary: #47613b;
+  --color-primary-hover: #395030;
+  --color-primary-subtle: #e4ead8;
+  --color-on-primary: #f7f2e4;
+
+  --color-border: #dccda9;
+  --color-border-strong: #c4b189;
+
+  --color-success: #4a7036;
+  --color-success-subtle: #e2ecd7;
+  --color-info: #3c6d6c;
+  --color-info-subtle: #dae9e8;
+  --color-accent: #d99a2b;
+  --color-accent-subtle: #f8e9c7;
+  --color-error: #a04b2b;
+  --color-error-subtle: #f6dfd3;
+  --color-overlay: #2e3a26;
+
+  /* ---- Spacing ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* ---- Radius ---- */
+  --rounded-sm: 6px;
+  --rounded-md: 10px;
+  --rounded-lg: 14px;
+  --rounded-full: 999px;
+
+  /* ---- Shadows ---- */
+  --shadow-e2: 0 4px 12px rgba(46, 58, 38, 0.08);
+  --shadow-e3: 0 12px 28px rgba(46, 58, 38, 0.12);
+
+  /* ---- Typography ---- */
+  --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Supreme', ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
+    Roboto, Helvetica, Arial, sans-serif;
+}
